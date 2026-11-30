@@ -364,6 +364,13 @@
       "place": "Остров Буве, Норвегия",
       "title": "Остров Буве",
       "photo": "https://commons.wikimedia.org/wiki/File:Bouvet_island_0.jpg"
+    },
+    {
+      "date": "2026-11-30",
+      "place": "Деринкую, Турция",
+      "title": "Деринкую",
+      "photo": "https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City_9831_Nevit_Enhancer.jpg",
+      "published_to_max": true
     }
   ]
 }
