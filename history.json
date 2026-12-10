@@ -410,6 +410,12 @@
       "place": "Каменные яйца Долины яиц, Мадагаскар",
       "title": "Каменные яйца Долины яиц",
       "published_to_max": true
+    },
+    {
+      "date": "2026-12-10",
+      "place": "Остров Пальмира, США",
+      "title": "Остров Пальмира",
+      "photo": "https://commons.wikimedia.org/wiki/File:Palmyra_Atoll.png"
     }
   ]
 }
