@@ -416,6 +416,13 @@
       "place": "Остров Пальмира, США",
       "title": "Остров Пальмира",
       "photo": "https://commons.wikimedia.org/wiki/File:Palmyra_Atoll.png"
+    },
+    {
+      "date": "2026-12-11",
+      "place": "Ферма фонтанов, Калифорния",
+      "title": "Ферма фонтанов",
+      "photo": "https://commons.wikimedia.org/wiki/File:Fountaingrove_Round_Barn.jpg",
+      "published_to_max": true
     }
   ]
 }
