@@ -429,6 +429,13 @@
       "place": "Подземный город Каймаклы, Турция",
       "title": "Подземный город Каймаклы",
       "photo": "https://commons.wikimedia.org/wiki/File:Kaymakli_underground_city_9003_Nevit_Enhancer.jpg"
+    },
+    {
+      "date": "2026-12-13",
+      "place": "Озеро Медуз, Палау",
+      "title": "Озеро Медуз",
+      "photo": "https://commons.wikimedia.org/wiki/File:Jellyfish_Lake_aerial_(March_2008).jpg",
+      "published_to_max": true
     }
   ]
 }
