@@ -436,6 +436,13 @@
       "title": "Озеро Медуз",
       "photo": "https://commons.wikimedia.org/wiki/File:Jellyfish_Lake_aerial_(March_2008).jpg",
       "published_to_max": true
+    },
+    {
+      "date": "2026-12-14",
+      "place": "Остров кукол, Мексика",
+      "title": "Остров кукол",
+      "photo": "https://commons.wikimedia.org/wiki/File:Casa_en_la_isla_de_las_muñecas.JPG",
+      "published_to_max": true
     }
   ]
 }
