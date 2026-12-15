@@ -443,6 +443,13 @@
       "title": "Остров кукол",
       "photo": "https://commons.wikimedia.org/wiki/File:Casa_en_la_isla_de_las_muñecas.JPG",
       "published_to_max": true
+    },
+    {
+      "date": "2026-12-15",
+      "place": "Кладбище кораблей в заливе Нуадибу, Мавритания",
+      "title": "Кладбище кораблей в заливе Нуадибу",
+      "photo": "https://commons.wikimedia.org/wiki/File:Ships_graveyard,_Nouadhibou,_Mauritania-2.jpg",
+      "published_to_max": true
     }
   ]
 }
