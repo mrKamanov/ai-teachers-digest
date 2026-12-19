@@ -470,6 +470,13 @@
       "place": "Термитники Боабаб-Крик, Австралия",
       "title": "Термитники Боабаб-Крик",
       "published_to_max": true
+    },
+    {
+      "date": "2026-12-19",
+      "place": "Озеро Моно, США",
+      "title": "Озеро Моно",
+      "photo": "https://commons.wikimedia.org/wiki/File:Mono_Lake_South_Tufa_August_2013_012.jpg",
+      "published_to_max": true
     }
   ]
 }
