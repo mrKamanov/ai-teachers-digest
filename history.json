@@ -477,6 +477,12 @@
       "title": "Озеро Моно",
       "photo": "https://commons.wikimedia.org/wiki/File:Mono_Lake_South_Tufa_August_2013_012.jpg",
       "published_to_max": true
+    },
+    {
+      "date": "2026-12-20",
+      "place": "Остров Мордвинова (Элефант), Антарктика",
+      "title": "Остров Мордвинова (Элефант)",
+      "published_to_max": true
     }
   ]
 }
