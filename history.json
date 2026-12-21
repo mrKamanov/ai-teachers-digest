@@ -483,6 +483,13 @@
       "place": "Остров Мордвинова (Элефант), Антарктика",
       "title": "Остров Мордвинова (Элефант)",
       "published_to_max": true
+    },
+    {
+      "date": "2026-12-21",
+      "place": "Крепость Сигирия, Шри-Ланка",
+      "title": "Крепость Сигирия",
+      "photo": "https://commons.wikimedia.org/wiki/File:Sigiriya_Rock_Fortress_View_from_Pidurangala_Rock.jpg",
+      "published_to_max": true
     }
   ]
 }
