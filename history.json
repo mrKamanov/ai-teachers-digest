@@ -509,6 +509,13 @@
       "place": "Остров Саркофаг (Райт), Антарктида",
       "title": "Остров Саркофаг (Райт)",
       "published_to_max": true
+    },
+    {
+      "date": "2026-12-25",
+      "place": "Озеро Клилук (Пятнистое озеро), Канада",
+      "title": "Озеро Клилук (Пятнистое озеро)",
+      "photo": "https://commons.wikimedia.org/wiki/File:Spotted_Lake_close-up.jpg",
+      "published_to_max": true
     }
   ]
 }
