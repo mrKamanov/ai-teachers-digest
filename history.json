@@ -522,6 +522,13 @@
       "place": "Остров Саркыз, Казахстан",
       "title": "Остров Саркыз",
       "published_to_max": true
+    },
+    {
+      "date": "2026-12-27",
+      "place": "Остров Норт-Сентинел, Индия",
+      "title": "Остров Норт-Сентинел",
+      "photo": "https://commons.wikimedia.org/wiki/File:North-Sentinel-Island-Sentinel-2A.png",
+      "published_to_max": true
     }
   ]
 }
