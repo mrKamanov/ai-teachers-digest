@@ -554,6 +554,13 @@
       "place": "Озеро Байконур, Казахстан",
       "title": "Озеро Байконур",
       "published_to_max": true
+    },
+    {
+      "date": "2027-01-01",
+      "place": "Башни молчания в Язде, Иран",
+      "title": "Башни молчания в Язде",
+      "photo": "https://commons.wikimedia.org/wiki/File:Tower_of_Silence_Wind_Towers_and_Ice_Chamber_Yazd_Iran_(cropped).jpg",
+      "published_to_max": true
     }
   ]
 }
